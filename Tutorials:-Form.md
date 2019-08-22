@@ -1,7 +1,3 @@
-# Orm
-https://github.com/letwang/HookPHP/blob/master/app/admin/tests/orm.php
-
-# Form
 ```
         $this->_view->assign(
             [
