@@ -62,6 +62,11 @@ root
 ## RabbitMQ
 - http://127.0.0.1:15673
 
+```
+account:	guest
+password:	guest
+```
+
 ## OpenResty
 - http://127.0.0.1:82
 
