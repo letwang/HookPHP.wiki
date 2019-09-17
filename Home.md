@@ -25,15 +25,11 @@ sudo docker run -itd -p 81:80 -p 82:8080 -p 3307:3306 -p 6380:6379 -p 27018:2701
 letwang/hookphp zsh && sudo docker exec -it hookphp zsh /usr/share/nginx/html/HookPHP/docker/init.sh
 ```
 ## 3.Demo
-### Web
 - http://www.admin.com:81
 - http://www.iot.com:81
 - http://www.paas.com:81
 - http://www.payment.com:81
 - http://www.store.com:81
-
-### OpenResty
-- http://127.0.0.1:82
 
 ```
 account:	admin@hookphp.com
@@ -64,6 +60,9 @@ root
 
 ## RabbitMQ
 - http://127.0.0.1:15673
+
+## OpenResty
+- http://127.0.0.1:82
 
 # [Command][2]
 # [Description][3]
