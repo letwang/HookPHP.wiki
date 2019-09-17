@@ -20,7 +20,7 @@ git pull && sudo docker run -itd -p 81:80 -p 82:8080 -p 3307:3306 -p 6380:6379 -
 -v `pwd`/docker/php/7.3/fpm/php.ini:/etc/php/7.3/fpm/php.ini \
 -v `pwd`/docker/php/7.3/fpm/pool.d:/etc/php/7.3/fpm/pool.d \
 -v `pwd`/docker/redis/redis.conf:/etc/redis/redis.conf \
--v `pwd`/docker/rabbitmq:/etc/rabbitmq \
+-v `pwd`/docker/rabbitmq/rabbitmq.config:/etc/rabbitmq/rabbitmq.config \
 -v `pwd`/docker/log:/var/log \
 -v `pwd`/../:/usr/share/nginx/html \
 letwang/hookphp zsh && sudo docker exec -it hookphp zsh /usr/share/nginx/html/HookPHP/docker/init.sh
