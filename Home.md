@@ -10,7 +10,7 @@
 ## 2.[Docker][1]
 ```
 git clone https://github.com/letwang/HookPHP.git && cd HookPHP &&
-sudo docker run -itd -p 81:80 -p 82:8080 -p 3307:3306 -p 6380:6379 -p 27018:27017 --name hookphp \
+sudo docker run -itd -p 81:80 -p 82:8080 -p 3307:3306 -p 6380:6379 -p 27018:27017 -p 15673:15672 --name hookphp \
 -v `pwd`/docker/mongodb/mongod.conf:/etc/mongod.conf \
 -v `pwd`/docker/mysql/mysql.cnf:/etc/mysql/conf.d/mysql.cnf \
 -v `pwd`/docker/nginx/nginx.conf:/etc/nginx/nginx.conf \
@@ -33,7 +33,7 @@ letwang/hookphp zsh && sudo docker exec -it hookphp zsh /usr/share/nginx/html/Ho
 - http://www.store.com:81
 
 ### OpenResty
-- http://www.admin.com:82
+- http://127.0.0.1:82
 
 ```
 account:	admin@hookphp.com
@@ -61,6 +61,9 @@ root
 127.0.0.1
 27018
 ```
+
+## RabbitMQ
+- http://127.0.0.1:15673
 
 # [Command][2]
 # [Description][3]
