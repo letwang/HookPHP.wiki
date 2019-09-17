@@ -25,27 +25,44 @@ sudo docker run -itd -p 81:80 -p 82:8080 -p 3307:3306 -p 6380:6379 -p 27018:2701
 letwang/hookphp zsh && sudo docker exec -it hookphp zsh /usr/share/nginx/html/HookPHP/docker/init.sh
 ```
 ## 3.Demo
-```
-http://www.admin.com:81/
-http://www.iot.com:81/
-http://www.paas.com:81/
-http://www.payment.com:81/
-http://www.store.com:81/
+### Web
+- http://www.admin.com:81
+- http://www.iot.com:81
+- http://www.paas.com:81
+- http://www.payment.com:81
+- http://www.store.com:81
 
+### OpenResty
+- http://www.admin.com:82
+
+```
 account:	admin@hookphp.com
 password:	12345678
 ```
+
+***
+
+# Port
+## MySQL
+```
+127.0.0.1
+3307
+root
+123456
+```
+## Redis
+```
+127.0.0.1
+6380
+123456
+```
+## MongoDB
+```
+127.0.0.1
+27018
+```
+
 # [Command][2]
-```
-# Entering Container
-sudo docker exec -it hookphp zsh
-
-# Exit Container
-exit
-
-# Delete Container
-sudo docker rm -f hookphp
-```
 # [Description][3]
 
 [1]: https://hub.docker.com/r/letwang/hookphp
