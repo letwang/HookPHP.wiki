@@ -5,5 +5,5 @@
 * [Roadmap](https://github.com/letwang/HookPHP/wiki/Roadmap)
 * [FAQ](https://github.com/letwang/HookPHP/wiki/FAQ)
 * Tutorials
-   - [Orm](https://github.com/letwang/HookPHP/blob/master/app/admin/tests/orm.php)
+   - [Orm](https://github.com/letwang/HookPHP/blob/master/app/admin/tests/Orm.php)
    - [Form](https://github.com/letwang/HookPHP/wiki/Tutorials-Form)
