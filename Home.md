@@ -72,6 +72,16 @@ password:	guest
 - http://127.0.0.1:82
 
 # [Command][2]
+```
+# Entering Container
+sudo docker exec -it hookphp zsh
+
+# Exit Container
+exit
+
+# Delete Container
+sudo docker rm -f hookphp
+```
 # [Description][3]
 
 [1]: https://hub.docker.com/r/letwang/hookphp
