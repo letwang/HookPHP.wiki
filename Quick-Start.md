@@ -33,10 +33,44 @@ http://www.iot.com:81/
 http://www.paas.com:81/
 http://www.payment.com:81/
 http://www.store.com:81/
-
+```
 account:	admin@hookphp.com
 password:	12345678
 ```
+
+***
+
+# Port
+## MySQL
+```
+127.0.0.1
+3307
+root
+123456
+```
+## Redis
+```
+127.0.0.1
+6380
+123456
+```
+## MongoDB
+```
+127.0.0.1
+27018
+```
+
+## RabbitMQ
+- http://127.0.0.1:15673
+
+```
+account:	guest
+password:	guest
+```
+
+## OpenResty
+- http://127.0.0.1:82
+
 # [Command][2]
 ```
 # Entering Container
