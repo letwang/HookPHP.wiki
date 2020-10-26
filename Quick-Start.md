@@ -27,12 +27,12 @@ git pull && sudo docker run -itd -p 81:80 -p 82:8080 -p 3307:3306 -p 6380:6379 -
 letwang/hookphp zsh && sudo docker exec -it hookphp zsh /usr/share/nginx/html/HookPHP/docker/init.sh
 ```
 ## 3.Demo
-```
-http://www.admin.com:81/
-http://www.iot.com:81/
-http://www.paas.com:81/
-http://www.payment.com:81/
-http://www.store.com:81/
+- http://www.admin.com:81
+- http://www.iot.com:81
+- http://www.paas.com:81
+- http://www.payment.com:81
+- http://www.store.com:81
+
 ```
 account:	admin@hookphp.com
 password:	12345678
