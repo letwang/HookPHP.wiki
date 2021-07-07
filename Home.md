@@ -8,9 +8,10 @@ tee -a /etc/hosts <<EOF
 127.0.0.1 www.store.com
 EOF
 
+wget https://gitee.com/cart/HookPHP/raw/master/Start &&
 sudo docker run -itd -p 81:80 -p 3307:3306 -p 6380:6379 -p 27018:27017 -p 15673:15672 -p 9002:9001 --name hookphp \
 -v `pwd`/:/usr/local/openresty/nginx/html/wwwroot \
-letwang/hookphp bash && sudo docker exec -it hookphp bash
+letwang/hookphp bash && sudo docker exec -it hookphp bash /usr/local/openresty/nginx/html/wwwroot/Start
 ```
 # Demo
 - https://www.admin.com:81
