@@ -14,7 +14,7 @@ EOF
 ```
 sudo docker run -itd -p 81:80 -p 3307:3306 -p 6380:6379 -p 27018:27017 -p 15673:15672 -p 9002:9001 --name hookphp \
 -v `pwd`/:/usr/local/openresty/nginx/html/wwwroot \
-letwang/hookphp bash && sudo docker exec -it hookphp bash -c "cd /usr/local/openresty/nginx/html/HookPHP/ && git pull && sh Start"
+letwang/hookphp bash && sudo docker exec -it hookphp bash -c "git config --global user.email "498936940@qq.com" && git config --global user.name "letwang" && cd /usr/local/openresty/nginx/html/HookPHP/ && git pull && sh Start"
 ```
 ### 或者 全新构建
 ```
