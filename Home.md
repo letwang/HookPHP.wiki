@@ -1,7 +1,7 @@
 # Install
 ## 1.添加Hosts
 ```
-tee -a /etc/hosts <<EOF
+sudo tee -a /etc/hosts <<EOF
 127.0.0.1 www.admin.com
 127.0.0.1 www.iot.com
 127.0.0.1 www.paas.com
