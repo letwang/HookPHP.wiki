@@ -14,7 +14,7 @@ EOF
 git clone git@github.com:letwang/HookPHP.git && cd HookPHP
 ```
 ### 选择
-#### 开箱即用
+#### 开箱即用 🚀
 ```
 sudo docker run -itd -p 81:80 -p 3307:3306 -p 6380:6379 -p 27018:27017 -p 15673:15672 -p 9002:9001 --name hookphp \
 -v `pwd`/../:/usr/local/openresty/nginx/html/wwwroot \
@@ -22,7 +22,7 @@ sudo docker run -itd -p 81:80 -p 3307:3306 -p 6380:6379 -p 27018:27017 -p 15673:
 letwang/hookphp bash && sudo docker exec -it hookphp bash -c "cd /usr/local/openresty/nginx/html/HookPHP/ && sh Start"
 ```
 ### 或者
-#### 全新构建
+#### 全新构建 📦
 ```
 sudo docker run -itd -p 81:80 -p 3307:3306 -p 6380:6379 -p 27018:27017 -p 15673:15672 -p 9002:9001 --name hookphp \
 -v `pwd`/../:/usr/local/openresty/nginx/html/wwwroot \
