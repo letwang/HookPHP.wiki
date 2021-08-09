@@ -11,7 +11,7 @@ EOF
 ```
 ## 2.环境
 ```
-git clone git@github.com:letwang/HookPHP.git && cd HookPHP
+git clone git@github.com:letwang/HookPHP.git && cd HookPHP && git pull
 ```
 ### 选择
 #### 开箱即用 🚀
