@@ -48,6 +48,9 @@ admin@hookphp.com
 ## Local wwwroot
 - https://127.0.0.1:81/wwwroot/
 
+## APCu Local Cache
+- https://127.0.0.1:81/HookPHP/apc.php
+
 ## MySQL
 - https://127.0.0.1:81/phpMyAdmin/
 ```
