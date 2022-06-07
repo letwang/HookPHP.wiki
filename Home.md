@@ -3,19 +3,19 @@
 ```
 sudo tee -a /etc/hosts <<EOF
 127.0.0.1 www.admin.com
-127.0.0.1 api.admin.com
+127.0.0.1 console.admin.com
 
 127.0.0.1 www.iot.com
-127.0.0.1 api.iot.com
+127.0.0.1 console.iot.com
 
 127.0.0.1 www.paas.com
-127.0.0.1 api.paas.com
+127.0.0.1 console.paas.com
 
 127.0.0.1 www.payment.com
-127.0.0.1 api.payment.com
+127.0.0.1 console.payment.com
 
 127.0.0.1 www.store.com
-127.0.0.1 api.store.com
+127.0.0.1 console.store.com
 EOF
 ```
 ## 2.环境
